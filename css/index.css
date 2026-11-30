@@ -132,18 +132,13 @@
 .header .recruitment-badge--header .recruitment-badge-status {
     color: #222222;
     font-size: 14px;
-    font-weight: 700;
-    letter-spacing: 0.03em;
     line-height: 1;
     margin-bottom: 2px;
-    white-space: nowrap;
 }
 
 .header .recruitment-badge--header .slash {
     font-size: 16px;
-    letter-spacing: 0.04em;
     line-height: 1;
-    white-space: nowrap;
 }
 
 .header .recruitment-badge--header .recruiting {
@@ -226,11 +221,13 @@
 
     .header .recruitment-badge--header .recruitment-badge-status {
         font-size: 11px;
-        margin-bottom: 1px;
+        margin-bottom: 0;
+        line-height: 1.1;
     }
 
     .header .recruitment-badge--header .slash {
         font-size: 15px;
+        line-height: 1.1;
     }
 
     .header .recruitment-status--header {
@@ -1272,5 +1269,32 @@
 
     .cta-wrapper {
         margin-top: 40px;
+    }
+}
+
+/* 時期未定時専用：詳細はお問い合わせください */
+.header .recruitment-badge--header--inquiry {
+    gap: 2px;
+}
+
+.header .recruitment-badge--header--inquiry .recruitment-badge-status {
+    color: #222222;
+    font-size: 14px;
+    line-height: 1.1;
+    margin-bottom: 0;
+}
+
+.header .recruitment-badge--header--inquiry .slash {
+    font-size: 16px;
+    line-height: 1.1;
+}
+
+@media (max-width: 480px) {
+    .header .recruitment-badge--header--inquiry .recruitment-badge-status {
+        font-size: 11px;
+    }
+
+    .header .recruitment-badge--header--inquiry .slash {
+        font-size: 15px;
     }
 }
